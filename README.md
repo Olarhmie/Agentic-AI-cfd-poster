@@ -10,6 +10,7 @@ Afeez Olamilekan Isiaka¹, Ethan Herron², Aditya Balu, Ph.D.², Baskar Ganapath
 Research Experiences for Undergraduates (REU), Translational AI Center (TrAC), Iowa State University
 
 📄 [View the poster (PDF)](Isiaka_AgenticAI_Poster.pdf)
+💻 [Code: text-to-CAD geometry pipeline](https://github.com/Olarhmie/text-2-cad)
 
 ## Overview
 
